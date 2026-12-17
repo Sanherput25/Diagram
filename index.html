@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagram File Resort</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Diagram Resort</h1>
+        <p>Diagram Sistem Resort (UML/UseCase/Flowchart)</p>
+    </header>
+
+    <!-- KONTEN UTAMA -->
+    <main class="container">
+
+        <section class="intro">
+            <h2>Announcement</h2>
+            <p>
+                Tengok dulu,perhatikan baik baik bes tu pilih,mau pengunjung aja atau sekalian campur dengan tim resort.
+            </p>
+        </section>
+
+        <!-- PILIHAN KATEGORI -->
+        <section class="pilihan">
+            <button class="tombol aktif"
+                onclick="pilihKategori('pengunjung', this)">
+                1. Khusus Pengunjung
+            </button>
+
+            <button class="tombol"
+                onclick="pilihKategori('gabungan', this)">
+                2. Pengunjung dan Tim Resort
+            </button>
+        </section>
+
+        <!-- DAFTAR DIAGRAM -->
+        <section class="diagram-section">
+
+            <h2 id="judulKategori">
+                Diagram Khusus Pengunjung
+            </h2>
+
+            <p id="deskripsiKategori">
+                Berikut adalah diagram untuk pengunjung.
+            </p>
+
+            <div class="diagram-container" id="daftarDiagram">
+
+                <!-- GAMBAR AKAN DITAMPILKAN MELALUI JAVASCRIPT -->
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- TAMPILAN GAMBAR BESAR -->
+    <div class="modal" id="modal">
+
+        <button class="tutup" onclick="tutupGambar()">×</button>
+
+        <div class="kontrol-zoom">
+            <button onclick="ubahZoom(0.2)">+</button>
+            <button onclick="ubahZoom(-0.2)">−</button>
+        </div>
+
+        <div class="gambar-besar">
+            <img id="gambarBesar" src="" alt="Diagram">
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Diagram Sistem Resort</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
