@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="color-scheme" content="only light"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diagram Telunas Beach Resort</title>
+<meta name="claude:search" content="Halaman berbahasa Indonesia yang menjelaskan class diagram, sequence diagram, use case diagram, dan flowchart pemesanan Telunas Beach Resort. Setiap diagram disertai gambar dan penjelasan langkah demi langkah.">
+<style>
+:root{color-scheme:only light}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f3f7f8;color:#1d2b33;font:16px/1.65 system-ui,sans-serif}
+header{background:#0f5e6b;color:#fff;padding:36px 20px;text-align:center}
+header h1{margin:0;font-size:1.8rem}header p{margin:6px 0 0}
+nav{position:sticky;top:0;background:#fff;border-bottom:1px solid #d5e2e5;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:10px;z-index:2}
+nav a{color:#0f5e6b;text-decoration:none;font-weight:600;padding:5px 14px;border:1px solid #0f5e6b;border-radius:20px;font-size:.9rem}
+main{max-width:900px;margin:auto;padding:0 14px}
+section{background:#fff;border:1px solid #d5e2e5;border-radius:12px;padding:22px;margin:26px 0;scroll-margin-top:110px}
+figure{margin:0 0 20px;text-align:center}
+figure img{max-width:100%;height:auto;border:1px solid #d5e2e5;border-radius:8px;cursor:zoom-in}
+figcaption{font-size:.85rem;color:#5a6b73}
+h2{color:#0f5e6b;border-bottom:3px solid #e8b75a;padding-bottom:6px}
+h3{color:#0f5e6b;margin-top:28px}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:10px 0}
+th,td{border:1px solid #d5e2e5;padding:7px 10px;text-align:left;vertical-align:top}th{background:#e5f1f3}
+code{background:#fff1cc;color:#1d2b33;border:1px solid #e8b75a;padding:1px 5px;border-radius:4px;font-size:.9em;overflow-wrap:anywhere}
+#z{border:0;padding:0;width:96vw;height:92vh;max-width:none;max-height:none;border-radius:8px}
+#z::backdrop{background:#000b}
+#z div{overflow:auto;height:calc(100% - 48px)}
+#z img{width:max(100%,1100px);display:block}
+#z button{height:48px;width:100%;border:0;background:#0f5e6b;color:#fff;font-size:1rem;cursor:pointer}
+nav button{font:600 .9rem system-ui,sans-serif;background:#e8b75a;color:#1d2b33;border:1px solid #e8b75a;border-radius:20px;padding:5px 14px;cursor:pointer}
+#sr{background:#fff;color:#1d2b33;border:0;border-radius:12px;padding:0;width:min(860px,94vw);max-height:90vh}
+#sr::backdrop{background:#000b}
+#sr .top{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:10px;background:#0f5e6b;color:#fff;padding:10px 16px}
+#sr .top button{background:#fff;color:#0f5e6b;border:0;border-radius:16px;padding:6px 16px;cursor:pointer}
+#sr .isi{padding:6px 16px 18px}
+details{border:1px solid #d5e2e5;border-radius:8px;margin:12px 0;padding:0 14px}
+summary{cursor:pointer;font-weight:700;color:#0f5e6b;padding:12px 0}
+</style></head><body>
+<header><h1>Diagram Telunas Beach Resort</h1><p>Gambar dan penjelasan alur langkah demi langkah</p></header>
+<nav>
+<a href="#class">Class Diagram</a>
+<a href="#sequence">Sequence Diagram</a>
+<a href="#usecase">Use Case Diagram</a>
+<a href="#flow">Flowchart</a>
+<button type="button" id="bs">💡 Saran Perbaikan</button></nav><main>
+<section id="class"><figure><img src="class-diagram.png" alt="Class Diagram Telunas Beach Resort" loading="lazy"><figcaption>Gambar 1. Class Diagram (ketuk gambar untuk memperbesar)</figcaption></figure><h2>Penjelasan UML Class Diagram Telunas Resort</h2>
+<p>Diagram ini menggambarkan <strong>siapa saja yang terlibat</strong>, <strong>data apa yang disimpan</strong>, dan <strong>apa yang bisa dilakukan</strong> dalam proses pemesanan penginapan lewat website.</p>
+<h3>Cara membaca kotak</h3>
+<p>Setiap kotak disebut <strong>class</strong> (kelas) dan punya tiga bagian:</p>
+<ol>
+<li><strong>Atas:</strong> nama kelas</li>
+<li><strong>Tengah:</strong> <em>attribute</em>, yaitu data yang disimpan</li>
+<li><strong>Bawah:</strong> <em>method</em>, yaitu kegiatan yang bisa dilakukan</li>
+</ol>
+<p>Tanda <strong>+</strong> berarti <em>public</em> (bisa diakses bagian lain). <code>String</code> = teks, <code>Integer</code> = bilangan bulat, <code>Decimal</code> = angka desimal (untuk uang), <code>Date</code> = tanggal. <code>«boundary»</code> berarti bagian yang berhadapan langsung dengan pengguna, yaitu halaman atau tampilan.</p>
+<h3>Alur langkah demi langkah</h3>
+<h4>Langkah 1: Tamu membuka website</h4>
+<p><strong>Guest</strong> (tamu/pengunjung) <strong>accesses</strong> (mengakses) <strong>Website</strong>.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Tulisan</th>
+<th>Arti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>name</code>, <code>email</code></td>
+<td>nama dan email tamu</td>
+</tr>
+<tr>
+<td><code>viewWebsite()</code></td>
+<td>melihat website</td>
+</tr>
+<tr>
+<td><code>selectBungalow()</code></td>
+<td>memilih bungalow</td>
+</tr>
+<tr>
+<td><code>submitBooking()</code></td>
+<td>mengirim pemesanan</td>
+</tr>
+</tbody>
+</table></div>
+<h4>Langkah 2: Website menampilkan informasi</h4>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Tulisan</th>
+<th>Arti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>displayHome()</code></td>
+<td>menampilkan halaman beranda</td>
+</tr>
+<tr>
+<td><code>displayBungalows()</code></td>
+<td>menampilkan daftar bungalow</td>
+</tr>
+<tr>
+<td><code>displayDining()</code></td>
+<td>menampilkan informasi makan</td>
+</tr>
+<tr>
+<td><code>displayActivities()</code></td>
+<td>menampilkan kegiatan wisata</td>
+</tr>
+<tr>
+<td><code>displaySuccess()</code></td>
+<td>menampilkan halaman berhasil</td>
+</tr>
+</tbody>
+</table></div>
+<p>Website <strong>displays</strong> (menampilkan) <strong>Bungalow</strong>, yaitu kamar penginapan:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Tulisan</th>
+<th>Arti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>bungalowName</code></td>
+<td>nama bungalow</td>
+</tr>
+<tr>
+<td><code>price</code></td>
+<td>harga</td>
+</tr>
+<tr>
+<td><code>capacity</code></td>
+<td>kapasitas (jumlah orang)</td>
+</tr>
+<tr>
+<td><code>displayDetails()</code></td>
+<td>menampilkan rincian kamar</td>
+</tr>
+</tbody>
+</table></div>
+<h4>Langkah 3: Tamu membuat pemesanan</h4>
+<p>Tamu <strong>creates</strong> (membuat) <strong>Booking</strong> (pemesanan), dan setiap pemesanan <strong>selects</strong> (memilih) satu bungalow.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Tulisan</th>
+<th>Arti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>guestName</code></td>
+<td>nama pemesan</td>
+</tr>
+<tr>
+<td><code>email</code></td>
+<td>email pemesan</td>
+</tr>
+<tr>
+<td><code>checkIn</code></td>
+<td>tanggal masuk</td>
+</tr>
+<tr>
+<td><code>checkOut</code></td>
+<td>tanggal keluar</td>
+</tr>
+<tr>
+<td><code>nights</code></td>
+<td>jumlah malam</td>
+</tr>
+<tr>
+<td><code>guests</code></td>
+<td>jumlah tamu</td>
+</tr>
+<tr>
+<td><code>bookingStatus</code></td>
+<td>status pemesanan</td>
+</tr>
+</tbody>
+</table></div>
+<h4>Langkah 4: Biaya dihitung</h4>
+<p>Booking <strong>generates</strong> (menghasilkan) <strong>BookingSummary</strong> (ringkasan biaya).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Tulisan</th>
+<th>Arti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>basePrice</code></td>
+<td>harga dasar</td>
+</tr>
+<tr>
+<td><code>tax</code></td>
+<td>pajak</td>
+</tr>
+<tr>
+<td><code>serviceFee</code></td>
+<td>biaya layanan</td>
+</tr>
+<tr>
+<td><code>totalPrice</code></td>
+<td>total harga</td>
+</tr>
+<tr>
+<td><code>calculateTotal()</code></td>
+<td>menghitung total</td>
+</tr>
+</tbody>
+</table></div>
+<p>Contoh dengan angka permisalan: harga 100 per malam × 2 malam = 200. Ditambah pajak 10% (20) dan layanan 9% (18), totalnya <strong>238</strong>.</p>
+<h4>Langkah 5: Pemesanan diperiksa dan dikirim</h4>
+<ul>
+<li><code>validateBooking()</code>: memeriksa apakah data sudah benar dan lengkap</li>
+<li><code>submitBooking()</code>: mengirim pemesanan</li>
+</ul>
+<h4>Langkah 6: Muncul halaman berhasil</h4>
+<p>Booking <strong>provides result</strong> (memberikan hasil) ke <strong>SuccessPage</strong> (halaman sukses), yang ditampilkan oleh Website. <code>displayConfirmation()</code> artinya menampilkan konfirmasi.</p>
+<h4>Langkah 7: Staf resort menindaklanjuti</h4>
+<p><strong>ResortStaff</strong> (staf resort/tim admin) <strong>follows up</strong> (menindaklanjuti) pemesanan.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Tulisan</th>
+<th>Arti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>staffName</code></td>
+<td>nama staf</td>
+</tr>
+<tr>
+<td><code>viewBookingRequest()</code></td>
+<td>melihat permintaan pemesanan</td>
+</tr>
+<tr>
+<td><code>checkBookingDetails()</code></td>
+<td>memeriksa rincian pemesanan</td>
+</tr>
+<tr>
+<td><code>followUpBooking()</code></td>
+<td>menindaklanjuti, misalnya menghubungi tamu</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Arti angka dan simbol pada garis</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Simbol</th>
+<th>Arti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tamu <code>1</code> ke Booking <code>0..*</code></td>
+<td>satu tamu bisa punya nol sampai banyak pemesanan</td>
+</tr>
+<tr>
+<td>Staf <code>0..1</code> ke Booking <code>0..*</code></td>
+<td>satu pemesanan ditangani paling banyak satu staf (bisa belum ada), dan satu staf bisa menangani banyak pemesanan</td>
+</tr>
+<tr>
+<td>Booking <code>0..*</code> ke Bungalow <code>1</code></td>
+<td>setiap pemesanan memilih satu bungalow, dan satu bungalow bisa dipilih di banyak pemesanan</td>
+</tr>
+<tr>
+<td>Booking <code>1</code> ke BookingSummary <code>1</code></td>
+<td>satu pemesanan punya satu ringkasan biaya</td>
+</tr>
+<tr>
+<td>◆ (wajik hitam)</td>
+<td><em>composition</em>: ringkasan biaya adalah bagian dari Booking, jadi ikut hilang jika Booking dihapus</td>
+</tr>
+<tr>
+<td>→ (panah)</td>
+<td>arah hubungan: siapa mengakses atau memakai siapa</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Ringkasan singkat</h3>
+<p>Tamu membuka website → melihat bungalow → membuat pemesanan → biaya dihitung → data diperiksa dan dikirim → muncul konfirmasi → staf menindaklanjuti.</p></section>
+<section id="sequence"><figure><img src="sequence-diagram.png" alt="Sequence Diagram Telunas Beach Resort" loading="lazy"><figcaption>Gambar 2. Sequence Diagram (ketuk gambar untuk memperbesar)</figcaption></figure><h2>Penjelasan UML Sequence Diagram</h2>
+<p><em>Sequence diagram</em> artinya <strong>diagram urutan</strong>: siapa mengirim apa kepada siapa, dibaca <strong>dari atas ke bawah</strong> sesuai urutan waktu.</p>
+<h3>Pihak yang terlibat</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Tulisan</th>
+<th>Arti</th>
+<th>Perannya</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Guest</strong></td>
+<td>tamu</td>
+<td>orang yang ingin memesan</td>
+</tr>
+<tr>
+<td><strong>Website</strong></td>
+<td>situs web</td>
+<td>menampilkan halaman</td>
+</tr>
+<tr>
+<td><strong>Bungalow</strong></td>
+<td>kamar penginapan</td>
+<td>menyediakan data kamar</td>
+</tr>
+<tr>
+<td><strong>Booking Form</strong></td>
+<td>formulir pemesanan</td>
+<td>menerima dan memeriksa data</td>
+</tr>
+<tr>
+<td><strong>Booking Summary</strong></td>
+<td>ringkasan pemesanan</td>
+<td>menghitung biaya</td>
+</tr>
+<tr>
+<td><strong>Success Page</strong></td>
+<td>halaman berhasil</td>
+<td>menampilkan konfirmasi</td>
+</tr>
+<tr>
+<td><strong>Resort Staff</strong></td>
+<td>staf resort</td>
+<td>menindaklanjuti pesanan</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Simbol:</strong> gambar orang = <em>actor</em> (pelaku). Garis tegak = <em>lifeline</em> (garis hidup selama proses). Panah penuh (──▶) = permintaan atau tindakan. Panah putus-putus (- - ▶) = balasan atau hasil. Panah melingkar = melakukan sesuatu sendiri.</p>
+<h3>Alur langkah demi langkah</h3>
+<h4>A. Melihat website</h4>
+<ol>
+<li><strong>Tamu → Website:</strong> tamu membuka website.</li>
+<li><strong>Website → Tamu:</strong> website menampilkan <em>Home</em> (beranda).</li>
+<li><strong>Tamu → Website:</strong> tamu membuka menu <em>Bungalows</em>.</li>
+<li><strong>Website → Bungalow:</strong> website meminta informasi kamar.</li>
+<li><strong>Bungalow → Website:</strong> data kamar diberikan (nama, harga, kapasitas).</li>
+<li><strong>Website → Tamu:</strong> pilihan kamar ditampilkan.</li>
+</ol>
+<h4>B. Memilih kamar dan mengisi formulir</h4>
+<ol start="7">
+<li><strong>Tamu → Website:</strong> tamu memilih kamar.</li>
+<li><strong>Website → Tamu:</strong> halaman <em>Booking</em> (pemesanan) terbuka.</li>
+<li><strong>Tamu → Booking Form:</strong> tamu mengisi formulir.</li>
+<li><strong>Booking Form → dirinya sendiri:</strong> data diperiksa (validasi).</li>
+</ol>
+<h4>C. Kotak <code>alt</code>: ada dua kemungkinan</h4>
+<p><code>alt</code> berasal dari <em>alternative</em> (pilihan). Hanya <strong>satu</strong> jalur yang dijalankan, seperti "jika ... maka ..., jika tidak ...".</p>
+<p><strong>Jika data tidak valid (salah atau belum lengkap):</strong></p>
+<ol start="11">
+<li>Muncul <strong>pesan kesalahan</strong>. Tamu perlu memperbaiki datanya.</li>
+</ol>
+<p><strong>Jika data valid (benar):</strong></p>
+<ol start="12">
+<li><strong>Booking Form → Booking Summary:</strong> biaya dihitung.</li>
+<li><strong>Booking Summary → Tamu:</strong> total biaya ditampilkan.</li>
+<li><strong>Tamu → Booking Form:</strong> tamu mengirim pesanan.</li>
+<li><strong>Booking Form → Success Page:</strong> proses berhasil, pindah ke halaman sukses.</li>
+<li><strong>Success Page → Tamu:</strong> konfirmasi ditampilkan.</li>
+<li><strong>Booking Form → Staf:</strong> permintaan pemesanan diterima staf.</li>
+<li><strong>Staf → dirinya sendiri:</strong> staf memeriksa rincian pesanan.</li>
+<li><strong>Staf → Tamu:</strong> staf menindaklanjuti, misalnya menghubungi tamu.</li>
+</ol>
+<h3>Ringkasan singkat</h3>
+<p>Buka website → lihat dan pilih kamar → isi formulir → diperiksa → (salah: perbaiki) atau (benar: lihat total → kirim → konfirmasi) → staf memproses.</p></section>
+<section id="usecase"><figure><img src="use-case-diagram.png" alt="Use Case Diagram Telunas Beach Resort" loading="lazy"><figcaption>Gambar 3. Use Case Diagram (ketuk gambar untuk memperbesar)</figcaption></figure><h2>Penjelasan Use Case Diagram</h2>
+<p><em>Use case diagram</em> menunjukkan <strong>siapa bisa melakukan apa</strong> di dalam sistem. Fokusnya pada daftar kegiatan, bukan urutan teknis seperti pada <em>sequence diagram</em>.</p>
+<h3>Cara membacanya</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Bagian</th>
+<th>Arti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kotak besar <strong>Telunas Beach Resort System</strong></td>
+<td>batas sistem: semua fitur yang ada di dalamnya</td>
+</tr>
+<tr>
+<td><strong>Guest</strong></td>
+<td>tamu atau pengunjung (pelaku/<em>actor</em>)</td>
+</tr>
+<tr>
+<td><strong>Resort Staff</strong></td>
+<td>staf resort atau tim admin (pelaku)</td>
+</tr>
+<tr>
+<td>Bentuk lonjong</td>
+<td><em>use case</em>, yaitu satu kegiatan</td>
+</tr>
+<tr>
+<td>Garis penuh</td>
+<td>pelaku melakukan kegiatan tersebut</td>
+</tr>
+<tr>
+<td>Panah putus-putus</td>
+<td>hubungan antar kegiatan</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Alur kegiatan Tamu (Guest)</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Langkah</th>
+<th>Tulisan</th>
+<th>Arti</th>
+<th>Yang dilakukan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>View Home</strong></td>
+<td>melihat beranda</td>
+<td>membuka halaman utama</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>View Bungalows</strong></td>
+<td>melihat bungalow</td>
+<td>melihat pilihan kamar</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>View Dining</strong></td>
+<td>melihat info makan</td>
+<td>melihat informasi makanan</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>View Activities</strong></td>
+<td>melihat kegiatan</td>
+<td>melihat aktivitas wisata</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Select Bungalow</strong></td>
+<td>memilih bungalow</td>
+<td>menentukan kamar</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Fill Booking Form</strong></td>
+<td>mengisi formulir</td>
+<td>memasukkan data pemesanan</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>View Booking Summary</strong></td>
+<td>melihat ringkasan</td>
+<td>mengecek rincian dan total biaya</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>Submit Booking</strong></td>
+<td>mengirim pemesanan</td>
+<td>menekan tombol kirim</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>View Booking Success</strong></td>
+<td>melihat halaman berhasil</td>
+<td>melihat konfirmasi</td>
+</tr>
+</tbody>
+</table></div>
+<p>Langkah 1–4 <strong>boleh dilakukan dalam urutan apa saja</strong> atau dilewati. Nomor di atas hanya contoh alur yang umum.</p>
+<p><strong>Arti <code>include</code>:</strong> artinya "termasuk" atau "pasti ikut". Setiap kali tamu mengisi formulir (<em>Fill Booking Form</em>), ringkasan biaya (<em>View Booking Summary</em>) <strong>otomatis ikut ditampilkan</strong>.</p>
+<h3>Alur kegiatan Staf (Resort Staff)</h3>
+<p>Alur ini dimulai setelah tamu mengirim pemesanan (<strong>permintaan dikirim</strong>).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Langkah</th>
+<th>Tulisan</th>
+<th>Arti</th>
+<th>Yang dilakukan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Receive Booking Request</strong></td>
+<td>menerima permintaan</td>
+<td>menerima data pesanan</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Check Booking Details</strong></td>
+<td>memeriksa rincian</td>
+<td>mengecek nama, tanggal, kamar, dan jumlah tamu</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Follow Up Booking</strong></td>
+<td>menindaklanjuti</td>
+<td>menghubungi tamu</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Ringkasan alur</h3>
+<p><strong>Tamu:</strong> lihat-lihat → pilih kamar → isi formulir → cek biaya → kirim → lihat konfirmasi</p>
+<p><strong>Staf:</strong> terima permintaan → periksa → tindak lanjuti</p></section>
+<section id="flow"><figure><img src="flowchart.png" alt="Flowchart Telunas Beach Resort" loading="lazy"><figcaption>Gambar 4. Flowchart (ketuk gambar untuk memperbesar)</figcaption></figure><h2>Penjelasan Flowchart</h2>
+<p><em>Flowchart</em> (diagram alir) menunjukkan jalannya proses dari <strong>Mulai</strong> sampai <strong>Selesai</strong>. Ikuti saja arah panahnya.</p>
+<h3>Arti bentuk</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Bentuk</th>
+<th>Arti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lonjong hijau</td>
+<td>awal atau akhir proses</td>
+</tr>
+<tr>
+<td>Kotak biru</td>
+<td>kegiatan yang dilakukan</td>
+</tr>
+<tr>
+<td>Belah ketupat kuning</td>
+<td>keputusan atau pertanyaan, jalurnya bercabang</td>
+</tr>
+<tr>
+<td>Panah</td>
+<td>arah langkah berikutnya</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Guest</strong> = tamu, <strong>Sistem</strong> = website, <strong>Tim Resort</strong> = staf atau admin.</p>
+<h3>Alur langkah demi langkah</h3>
+<h4>Tahap 1: Membuka website</h4>
+<ol>
+<li><strong>Mulai.</strong></li>
+<li>Tamu membuka website.</li>
+<li>Website menampilkan <strong>Home</strong> (beranda).</li>
+</ol>
+<h4>Tahap 2: Memilih menu (keputusan pertama)</h4>
+<ol start="4">
+<li>Tamu memilih salah satu menu:</li>
+</ol>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Menu</th>
+<th>Yang terjadi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Home</strong> (beranda)</td>
+<td>melihat informasi resort</td>
+</tr>
+<tr>
+<td><strong>Dining</strong> (tempat makan)</td>
+<td>melihat informasi makanan</td>
+</tr>
+<tr>
+<td><strong>Activities</strong> (kegiatan)</td>
+<td>melihat aktivitas wisata</td>
+</tr>
+<tr>
+<td><strong>Bungalows</strong> (kamar)</td>
+<td><strong>langsung</strong> ke pilihan bungalow (Tahap 3)</td>
+</tr>
+</tbody>
+</table></div>
+<ol start="5">
+<li>Setelah melihat Home, Dining, atau Activities, muncul pertanyaan <strong>"Ingin melakukan booking (pemesanan)?"</strong><ul>
+<li><strong>Tidak:</strong> kembali ke pilihan menu.</li>
+<li><strong>Ya:</strong> lanjut ke pilihan bungalow.</li>
+</ul>
+</li>
+</ol>
+<h4>Tahap 3: Memilih kamar</h4>
+<ol start="6">
+<li>Tamu melihat pilihan bungalow.</li>
+<li>Tamu memilih satu bungalow.</li>
+<li>Website membuka halaman <strong>Booking</strong>.</li>
+</ol>
+<h4>Tahap 4: Mengisi formulir</h4>
+<ol start="9">
+<li>Tamu mengisi formulir:<ul>
+<li>nama dan email</li>
+<li>tanggal <strong>check-in</strong> (tanggal masuk)</li>
+<li>jumlah malam dan jumlah tamu</li>
+</ul>
+</li>
+<li>Website <strong>memvalidasi</strong> (memeriksa) data.</li>
+</ol>
+<h4>Tahap 5: Pemeriksaan data (keputusan kedua)</h4>
+<ol start="11">
+<li><strong>Data valid (benar)?</strong><ul>
+<li><strong>Tidak:</strong> muncul pesan kesalahan, lalu tamu kembali mengisi formulir.</li>
+<li><strong>Ya:</strong> lanjut ke perhitungan biaya.</li>
+</ul>
+</li>
+</ol>
+<h4>Tahap 6: Biaya dan pengiriman (keputusan ketiga)</h4>
+<ol start="12">
+<li>Website menghitung biaya.</li>
+<li>Ringkasan harga ditampilkan.</li>
+<li><strong>Tamu mengirim booking?</strong><ul>
+<li><strong>Tidak:</strong> kembali ke formulir, misalnya untuk mengubah tanggal atau jumlah tamu.</li>
+<li><strong>Ya:</strong> website memproses permintaan.</li>
+</ul>
+</li>
+<li>Halaman <strong>Success</strong> (berhasil) ditampilkan.</li>
+</ol>
+<h4>Tahap 7: Tugas Tim Resort</h4>
+<ol start="16">
+<li>Tim Resort menerima permintaan pemesanan.</li>
+<li>Memeriksa rincian pemesanan.</li>
+<li>Menindaklanjuti, misalnya menghubungi tamu.</li>
+<li><strong>Selesai.</strong></li>
+</ol>
+<h3>Ringkasan singkat</h3>
+<p>Buka website → pilih menu → pilih bungalow → isi formulir → periksa data → lihat harga → kirim → berhasil → diproses tim resort → selesai.</p></section>
+<dialog id="sr"><div class="top"><strong>Saran Perbaikan &amp; Antisipasi Pertanyaan Dosen</strong><button type="button" id="tutup">Tutup</button></div><div class="isi">
+<details><summary>1. Class Diagram</summary><h3>Saran perbaikan</h3>
+<ul>
+<li><strong><code>checkOut</code>:</strong> ada di diagram, tetapi formulir di website hanya meminta tanggal check-in dan jumlah malam. Hapus dari diagram, atau hitung dan tampilkan di website.</li>
+<li><strong><code>bookingStatus</code>:</strong> belum ada di kode. Tandai sebagai rencana, atau tambahkan.</li>
+<li><strong>ResortStaff:</strong> di repositori tidak ada halaman khusus admin.</li>
+</ul>
+<h3>Jika ditanya dosen</h3>
+<p><strong>"Mana halaman untuk staf atau admin?"</strong></p>
+<p><em>Jawaban:</em> "Website kami berfokus pada sisi pengunjung. Staf menindaklanjuti pemesanan di luar website, dan alur pengiriman datanya masih rancangan."</p>
+<p><strong>"Mengapa ada <code>checkOut</code> dan <code>bookingStatus</code>, padahal tidak ada di program?"</strong></p>
+<p><em>Jawaban:</em> "Diagram kami memuat rancangan sistem. Keduanya belum diterapkan dan masuk rencana pengembangan."</p></details>
+<details><summary>2. Sequence Diagram</summary><h3>Saran perbaikan</h3>
+<ul>
+<li><strong>Urutan biaya:</strong> di website, total biaya sudah tampil sejak halaman Booking dibuka dan berubah saat kamar atau jumlah malam diganti. Validasi baru dilakukan saat tombol kirim ditekan. Pindahkan langkah hitung biaya ke sebelum validasi.</li>
+<li><strong>Langkah 17–19:</strong> belum berjalan di website, jadi beri keterangan "rancangan".</li>
+</ul>
+<h3>Jika ditanya dosen</h3>
+<p><strong>"Mengapa urutan di diagram berbeda dengan website?"</strong></p>
+<p><em>Jawaban:</em> "Di program, biaya dihitung otomatis lebih dulu agar tamu langsung melihat harga. Validasi dilakukan saat tombol kirim ditekan. Diagramnya perlu kami sesuaikan pada bagian itu."</p></details>
+<details><summary>3. Use Case Diagram</summary><h3>Saran perbaikan</h3>
+<ul>
+<li><strong>Panah putus-putus bagian staf:</strong> hubungan antar use case yang lazim adalah include, extend, dan generalisasi. Panah "permintaan dikirim" dan panah antar kegiatan staf menunjukkan urutan, yang lebih cocok di activity diagram.</li>
+<li><strong>Simbol pelaku:</strong> actor biasanya digambar sebagai orang-orangan (stick figure), bukan kotak.</li>
+</ul>
+<h3>Jika ditanya dosen</h3>
+<p><strong>"Apa arti panah putus-putus antar kegiatan staf?"</strong></p>
+<p><em>Jawaban:</em> "Itu kami pakai untuk menunjukkan urutan kerja. Dalam aturan use case, sebaiknya urutan digambar di activity diagram, dan itu menjadi perbaikan kami."</p>
+<p><strong>"Apa arti include?"</strong></p>
+<p><em>Jawaban:</em> "Saat tamu mengisi formulir, ringkasan biaya selalu ikut ditampilkan."</p></details>
+<details><summary>4. Flowchart</summary><h3>Saran perbaikan</h3>
+<ul>
+<li><strong>Jalur keluar:</strong> tamu yang hanya melihat-lihat terus kembali ke menu dan tidak sampai Selesai. Tambahkan pilihan "Keluar dari website?" yang mengarah ke Selesai.</li>
+<li><strong>Sesuaikan dengan program:</strong> harga tampil sebelum validasi, dan data belum terkirim ke Tim Resort.</li>
+</ul>
+<h3>Jika ditanya dosen</h3>
+<p><strong>"Kalau tamu tidak jadi memesan, prosesnya berakhir di mana?"</strong></p>
+<p><em>Jawaban:</em> "Tamu bisa menutup website kapan saja. Di diagram, jalur itu belum digambar, dan akan kami tambahkan sebagai pilihan keluar menuju Selesai."</p></details>
+<details><summary>5. Terkait Kode</summary><h3>Temuan dan saran</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Temuan</th>
+<th>Saran</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>endpoint</code> di <code>js/config.js</code> kosong, jadi data pemesanan tidak terkirim</td>
+<td>pasang server penerima dan isi alamatnya</td>
+</tr>
+<tr>
+<td>Halaman sukses bisa muncul walau server membalas error</td>
+<td>periksa <code>response.ok</code> setelah <code>fetch</code></td>
+</tr>
+<tr>
+<td>Tanggal yang sudah lewat masih bisa lolos jika diketik manual</td>
+<td>tambahkan pengecekan tanggal saat tombol kirim ditekan</td>
+</tr>
+<tr>
+<td>Tanggal "hari ini" memakai waktu UTC, sehingga sebelum pukul 07.00 WIB masih terbaca kemarin</td>
+<td>gunakan tanggal lokal</td>
+</tr>
+<tr>
+<td>Total harga tidak ikut dalam data yang dikirim</td>
+<td>hitung ulang di server, atau sertakan sebagai informasi</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Jika ditanya dosen</h3>
+<p><strong>"Data pemesanan disimpan di mana?"</strong></p>
+<p><em>Jawaban:</em> "Belum disimpan. Kode sudah menyiapkan pengiriman data berformat JSON, tetapi alamat server penerimanya belum diisi."</p>
+<p><strong>"Apa saja yang diperiksa sebelum pemesanan dikirim?"</strong></p>
+<p><em>Jawaban:</em> "Tanggal check-in dan nama harus terisi, dan format email harus benar. Minimal 2 malam, dan jumlah tamu dibatasi sesuai kapasitas kamar."</p>
+<p><strong>"Bagaimana total biaya dihitung?"</strong></p>
+<p><em>Jawaban:</em> "Harga per malam dikali jumlah malam, lalu ditambah pajak 10% dan service 9% dari harga dasar."</p></details>
+<details><summary>6. Jawaban Alternatif: Jika Sistem Admin Sudah Ada</summary><p><strong>Gunakan bagian ini hanya jika sistem admin benar-benar ada dan bisa ditunjukkan.</strong> Pastikan dulu <code>endpoint</code> sudah diisi dan data pemesanan sampai ke sistem admin.</p>
+<h3>Langkah menjawab</h3>
+<ol>
+<li>Jelaskan bahwa website pengunjung dan sistem admin adalah dua bagian terpisah.</li>
+<li>Tunjukkan pengiriman satu pemesanan contoh dari website.</li>
+<li>Buka sistem admin dan tunjukkan pemesanan itu masuk.</li>
+<li>Jelaskan cara staf memeriksa dan menindaklanjutinya.</li>
+</ol>
+<h3>Contoh jawaban</h3>
+<p><strong>"Bagaimana staf menerima pemesanan?"</strong></p>
+<p><em>Jawaban:</em> "Setelah tamu menekan kirim, data dikirim ke server dalam format JSON. Staf melihatnya di sistem admin, memeriksa rinciannya, lalu menghubungi tamu."</p>
+<p><strong>"Mengapa halaman admin tidak ada di repositori ini?"</strong></p>
+<p><em>Jawaban:</em> "Sistem admin dibuat terpisah dari website pengunjung. Kami bisa menunjukkannya langsung."</p></details>
+<details><summary>7. Pertanyaan Tambahan: Kode Program</summary><p><strong>"Teknologi apa yang dipakai, dan mengapa tanpa framework?"</strong></p>
+<p><em>Jawaban:</em> "HTML, CSS, dan JavaScript murni. Website kami sederhana, jadi tanpa framework sudah cukup."</p>
+<p><strong>"Apa fungsi tiap bahasa?"</strong></p>
+<p><em>Jawaban:</em> "HTML menyusun isi halaman, CSS mengatur tampilan, dan JavaScript membuat halaman bisa merespons, misalnya menghitung biaya."</p>
+<p><strong>"Bagaimana navbar dan footer bisa sama di semua halaman?"</strong></p>
+<p><em>Jawaban:</em> "Keduanya dibuat oleh <code>js/layout.js</code>, sehingga cukup diubah di satu tempat."</p>
+<p><strong>"Bagaimana data dari beranda sampai ke halaman Booking?"</strong></p>
+<p><em>Jawaban:</em> "<code>js/home.js</code> menaruh tanggal, jumlah malam, dan tamu di alamat (URL query parameter), lalu <code>js/booking.js</code> membacanya dengan <code>URLSearchParams</code>."</p>
+<p><strong>"Bagaimana filter kamar dan aktivitas bekerja?"</strong></p>
+<p><em>Jawaban:</em> "Fungsi <code>bindFilter</code> di <code>js/filter.js</code> dipakai bersama. Saat tombol filter diklik, bagian yang tidak sesuai disembunyikan."</p>
+<p><strong>"Di mana data harga dan kapasitas kamar disimpan?"</strong></p>
+<p><em>Jawaban:</em> "Di halaman <code>booking.html</code>, pada atribut <code>data-usd</code> dan <code>data-max</code>. Belum memakai database."</p>
+<p><strong>"Apakah website ini responsif?"</strong></p>
+<p><em>Jawaban:</em> "Ya. Aturan di <code>css/responsive.css</code> menyesuaikan tampilan untuk lebar maksimal 900px (tablet) dan 560px (ponsel)."</p>
+<p><strong>"Apakah validasi di browser sudah aman?"</strong></p>
+<p><em>Jawaban:</em> "Belum cukup. Data dari browser bisa diubah pengguna, jadi server nanti juga harus memeriksa ulang data dan menghitung ulang harga."</p>
+<p><strong>"Apakah semua tombol sudah berfungsi?"</strong></p>
+<p><em>Jawaban:</em> "Belum. Formulir langganan email di footer belum mengirim data, dan tautan media sosial masih kosong."</p></details>
+<details><summary>8. Pertanyaan Tambahan: Diagram</summary><p><strong>"Apa beda keempat diagram ini?"</strong></p>
+<p><em>Jawaban:</em> "Class diagram menunjukkan data dan hubungannya, sequence diagram urutan komunikasi, use case diagram siapa bisa melakukan apa, dan flowchart jalannya proses beserta keputusannya."</p>
+<p><strong>"Apa arti <code>0..*</code> dan <code>0..1</code>?"</strong></p>
+<p><em>Jawaban:</em> "<code>0..*</code> berarti nol sampai banyak. <code>0..1</code> berarti tidak ada atau satu."</p>
+<p><strong>"Mengapa BookingSummary memakai composition (wajik hitam)?"</strong></p>
+<p><em>Jawaban:</em> "Ringkasan biaya adalah bagian dari pemesanan dan tidak berdiri sendiri tanpa pemesanan."</p>
+<p><strong>"Apa arti «boundary» pada Website dan SuccessPage?"</strong></p>
+<p><em>Jawaban:</em> "Keduanya adalah bagian yang berhadapan langsung dengan pengguna."</p>
+<p><strong>"Apakah semua class di diagram ada di kode?"</strong></p>
+<p><em>Jawaban:</em> "Tidak sebagai class JavaScript. Diagram ini model rancangan, sedangkan kodenya memakai fungsi dan elemen HTML."</p>
+<p><strong>"Apa fungsi kotak <code>alt</code>?"</strong></p>
+<p><em>Jawaban:</em> "Menunjukkan dua kemungkinan: data tidak valid atau data valid. Hanya satu yang dijalankan."</p></details>
+<details><summary>9. Pertanyaan Tambahan: Alur Kerja</summary><p><strong>"Jelaskan alur pemesanan secara singkat."</strong></p>
+<p><em>Jawaban:</em> "Tamu membuka website, memilih kamar, mengisi formulir, melihat total biaya, lalu mengirim pemesanan dan melihat halaman berhasil."</p>
+<p><strong>"Apakah website mengecek ketersediaan kamar?"</strong></p>
+<p><em>Jawaban:</em> "Belum. Tombol cek ketersediaan hanya meneruskan data ke halaman Booking. Pengecekan stok kamar perlu server dan database."</p>
+<p><strong>"Bagaimana kalau dua tamu memesan kamar yang sama di tanggal yang sama?"</strong></p>
+<p><em>Jawaban:</em> "Belum ditangani. Ke depan, server harus mengecek tanggal yang sudah terisi sebelum menerima pemesanan."</p>
+<p><strong>"Apakah tamu bisa membayar di website?"</strong></p>
+<p><em>Jawaban:</em> "Belum. Website hanya sampai permintaan pemesanan, tanpa pembayaran."</p>
+<p><strong>"Apa arti halaman Success? Apakah pemesanan sudah pasti?"</strong></p>
+<p><em>Jawaban:</em> "Belum pasti. Itu halaman umpan balik setelah formulir diisi dengan benar. Dalam rancangan, staf masih harus memeriksa dan menghubungi tamu."</p>
+<p><strong>"Apa rencana pengembangan selanjutnya?"</strong></p>
+<p><em>Jawaban:</em> "Memasang server dan database, membuat halaman admin, mengecek ketersediaan kamar, dan mengirim email konfirmasi."</p></details>
+</div></dialog>
+</main><dialog id="z"><button>Tutup</button><div><img id="zi" alt=""></div></dialog>
+<script>
+const z=document.getElementById('z'),zi=document.getElementById('zi');
+document.querySelectorAll('figure img').forEach(m=>m.onclick=()=>{zi.src=m.src;zi.alt=m.alt;z.showModal()});
+z.querySelector('button').onclick=()=>z.close();
+const sr=document.getElementById('sr');
+document.getElementById('bs').onclick=()=>sr.showModal();
+document.getElementById('tutup').onclick=()=>sr.close();
+</script></body></html>
